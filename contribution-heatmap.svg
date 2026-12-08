@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="225" viewBox="0 0 860 225" role="img" aria-labelledby="heatmap-title">
-  <title id="heatmap-title">arnavprabhu GitHub contribution heatmap: 8,981 contributions · 162-day streak · longest 162 days, from 2025-12-07 to 2026-12-07.</title>
+  <title id="heatmap-title">arnavprabhu GitHub contribution heatmap: 9,120 contributions · 163-day streak · longest 163 days, from 2025-12-07 to 2026-12-08.</title>
   <rect width="860" height="225" rx="10" fill="#0d1117"/>
   <text x="14" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#c9d1d9">arnavprabhu@github · contributions</text>
-  <text x="14" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2025-12-07 → 2026-12-07</text>
+  <text x="14" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2025-12-07 → 2026-12-08</text>
   <rect x="14" y="57" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2025-12-07">
     <title>2025-12-07: 5 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="0.010s"/>
@@ -1570,7 +1570,7 @@
     <animate attributeName="y" from="67" to="73" begin="0.943s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="0.943s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="606" y="89" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-08-25">
+  <rect x="606" y="89" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-08-25">
     <title>2026-08-25: 158 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="0.988s"/>
     <animate attributeName="y" from="83" to="89" begin="0.988s" dur="0.38s" fill="freeze"/>
@@ -1588,7 +1588,7 @@
     <animate attributeName="y" from="115" to="121" begin="1.078s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.078s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="606" y="137" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-08-28">
+  <rect x="606" y="137" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-08-28">
     <title>2026-08-28: 253 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.123s"/>
     <animate attributeName="y" from="131" to="137" begin="1.123s" dur="0.38s" fill="freeze"/>
@@ -1667,13 +1667,13 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.081s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="638" y="121" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-09-10">
-    <title>2026-09-10: 31 contributions</title>
+    <title>2026-09-10: 32 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.126s"/>
     <animate attributeName="y" from="115" to="121" begin="1.126s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.126s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="638" y="137" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-09-11">
-    <title>2026-09-11: 9 contributions</title>
+    <title>2026-09-11: 10 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.171s"/>
     <animate attributeName="y" from="131" to="137" begin="1.171s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.171s" dur="0.26s" fill="freeze"/>
@@ -1733,7 +1733,7 @@
     <animate attributeName="opacity" from="0" to="1" begin="0.994s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="670" y="73" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-09-21">
-    <title>2026-09-21: 24 contributions</title>
+    <title>2026-09-21: 25 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.039s"/>
     <animate attributeName="y" from="67" to="73" begin="1.039s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.039s" dur="0.26s" fill="freeze"/>
@@ -1744,7 +1744,7 @@
     <animate attributeName="y" from="83" to="89" begin="1.084s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.084s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="670" y="105" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-09-23">
+  <rect x="670" y="105" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-09-23">
     <title>2026-09-23: 87 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.129s"/>
     <animate attributeName="y" from="99" to="105" begin="1.129s" dur="0.38s" fill="freeze"/>
@@ -1828,7 +1828,7 @@
     <animate attributeName="y" from="83" to="89" begin="1.132s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.132s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="702" y="105" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-10-07">
+  <rect x="702" y="105" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-07">
     <title>2026-10-07: 69 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.177s"/>
     <animate attributeName="y" from="99" to="105" begin="1.177s" dur="0.38s" fill="freeze"/>
@@ -1840,8 +1840,8 @@
     <animate attributeName="y" from="115" to="121" begin="1.222s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.222s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="702" y="137" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-10-09">
-    <title>2026-10-09: 84 contributions</title>
+  <rect x="702" y="137" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-09">
+    <title>2026-10-09: 87 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.267s"/>
     <animate attributeName="y" from="131" to="137" begin="1.267s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.267s" dur="0.26s" fill="freeze"/>
@@ -1852,7 +1852,7 @@
     <animate attributeName="y" from="147" to="153" begin="1.312s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.312s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="718" y="57" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-10-11">
+  <rect x="718" y="57" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-11">
     <title>2026-10-11: 75 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.066s"/>
     <animate attributeName="y" from="51" to="57" begin="1.066s" dur="0.38s" fill="freeze"/>
@@ -1864,7 +1864,7 @@
     <animate attributeName="y" from="67" to="73" begin="1.111s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.111s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="718" y="89" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-10-13">
+  <rect x="718" y="89" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-10-13">
     <title>2026-10-13: 207 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.156s"/>
     <animate attributeName="y" from="83" to="89" begin="1.156s" dur="0.38s" fill="freeze"/>
@@ -1876,7 +1876,7 @@
     <animate attributeName="y" from="99" to="105" begin="1.201s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.201s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="718" y="121" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-10-15">
+  <rect x="718" y="121" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-15">
     <title>2026-10-15: 82 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.246s"/>
     <animate attributeName="y" from="115" to="121" begin="1.246s" dur="0.38s" fill="freeze"/>
@@ -1889,13 +1889,13 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.291s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="718" y="153" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-17">
-    <title>2026-10-17: 39 contributions</title>
+    <title>2026-10-17: 34 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.336s"/>
     <animate attributeName="y" from="147" to="153" begin="1.336s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.336s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="734" y="57" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-18">
-    <title>2026-10-18: 41 contributions</title>
+    <title>2026-10-18: 35 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.090s"/>
     <animate attributeName="y" from="51" to="57" begin="1.090s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.090s" dur="0.26s" fill="freeze"/>
@@ -1913,7 +1913,7 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.180s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="734" y="105" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-21">
-    <title>2026-10-21: 4 contributions</title>
+    <title>2026-10-21: 5 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.225s"/>
     <animate attributeName="y" from="99" to="105" begin="1.225s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.225s" dur="0.26s" fill="freeze"/>
@@ -1925,13 +1925,13 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.270s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="734" y="137" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-23">
-    <title>2026-10-23: 15 contributions</title>
+    <title>2026-10-23: 6 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.315s"/>
     <animate attributeName="y" from="131" to="137" begin="1.315s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.315s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="734" y="153" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-24">
-    <title>2026-10-24: 12 contributions</title>
+    <title>2026-10-24: 13 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.360s"/>
     <animate attributeName="y" from="147" to="153" begin="1.360s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.360s" dur="0.26s" fill="freeze"/>
@@ -1943,7 +1943,7 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.114s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="750" y="73" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-10-26">
-    <title>2026-10-26: 39 contributions</title>
+    <title>2026-10-26: 42 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.159s"/>
     <animate attributeName="y" from="67" to="73" begin="1.159s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.159s" dur="0.26s" fill="freeze"/>
@@ -2014,13 +2014,13 @@
     <animate attributeName="y" from="131" to="137" begin="1.363s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.363s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="766" y="153" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-11-07">
+  <rect x="766" y="153" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-11-07">
     <title>2026-11-07: 256 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.408s"/>
     <animate attributeName="y" from="147" to="153" begin="1.408s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.408s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="782" y="57" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-11-08">
+  <rect x="782" y="57" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-08">
     <title>2026-11-08: 158 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.162s"/>
     <animate attributeName="y" from="51" to="57" begin="1.162s" dur="0.38s" fill="freeze"/>
@@ -2032,19 +2032,19 @@
     <animate attributeName="y" from="67" to="73" begin="1.207s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.207s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="782" y="89" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-10">
+  <rect x="782" y="89" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-10">
     <title>2026-11-10: 72 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.252s"/>
     <animate attributeName="y" from="83" to="89" begin="1.252s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.252s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="782" y="105" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-11-11">
-    <title>2026-11-11: 226 contributions</title>
+  <rect x="782" y="105" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-11-11">
+    <title>2026-11-11: 228 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.297s"/>
     <animate attributeName="y" from="99" to="105" begin="1.297s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.297s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="782" y="121" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-12">
+  <rect x="782" y="121" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-12">
     <title>2026-11-12: 81 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.342s"/>
     <animate attributeName="y" from="115" to="121" begin="1.342s" dur="0.38s" fill="freeze"/>
@@ -2062,7 +2062,7 @@
     <animate attributeName="y" from="147" to="153" begin="1.432s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.432s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="798" y="57" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-11-15">
+  <rect x="798" y="57" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-11-15">
     <title>2026-11-15: 209 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.186s"/>
     <animate attributeName="y" from="51" to="57" begin="1.186s" dur="0.38s" fill="freeze"/>
@@ -2074,7 +2074,7 @@
     <animate attributeName="y" from="67" to="73" begin="1.231s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.231s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="798" y="89" width="12" height="12" rx="2" fill="#26a641" opacity="1" data-date="2026-11-17">
+  <rect x="798" y="89" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-17">
     <title>2026-11-17: 139 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.276s"/>
     <animate attributeName="y" from="83" to="89" begin="1.276s" dur="0.38s" fill="freeze"/>
@@ -2123,7 +2123,7 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.300s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="814" y="105" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-25">
-    <title>2026-11-25: 33 contributions</title>
+    <title>2026-11-25: 35 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.345s"/>
     <animate attributeName="y" from="99" to="105" begin="1.345s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.345s" dur="0.26s" fill="freeze"/>
@@ -2140,19 +2140,19 @@
     <animate attributeName="y" from="131" to="137" begin="1.435s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.435s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="814" y="153" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-28">
+  <rect x="814" y="153" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-28">
     <title>2026-11-28: 74 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.480s"/>
     <animate attributeName="y" from="147" to="153" begin="1.480s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.480s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="830" y="57" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-29">
+  <rect x="830" y="57" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-29">
     <title>2026-11-29: 87 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.234s"/>
     <animate attributeName="y" from="51" to="57" begin="1.234s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.234s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="830" y="73" width="12" height="12" rx="2" fill="#006d32" opacity="1" data-date="2026-11-30">
+  <rect x="830" y="73" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-11-30">
     <title>2026-11-30: 71 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.279s"/>
     <animate attributeName="y" from="67" to="73" begin="1.279s" dur="0.38s" fill="freeze"/>
@@ -2195,13 +2195,13 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.258s" dur="0.26s" fill="freeze"/>
   </rect>
   <rect x="846" y="73" width="12" height="12" rx="2" fill="#39d353" opacity="1" data-date="2026-12-07">
-    <title>2026-12-07: 271 contributions</title>
+    <title>2026-12-07: 356 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.303s"/>
     <animate attributeName="y" from="67" to="73" begin="1.303s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.303s" dur="0.26s" fill="freeze"/>
   </rect>
-  <rect x="846" y="89" width="12" height="12" rx="2" fill="#161b22" opacity="1" data-date="">
-    <title>Outside displayed contribution period</title>
+  <rect x="846" y="89" width="12" height="12" rx="2" fill="#0e4429" opacity="1" data-date="2026-12-08">
+    <title>2026-12-08: 59 contributions</title>
     <set attributeName="opacity" to="0" begin="0s" end="1.348s"/>
     <animate attributeName="y" from="83" to="89" begin="1.348s" dur="0.38s" fill="freeze"/>
     <animate attributeName="opacity" from="0" to="1" begin="1.348s" dur="0.26s" fill="freeze"/>
@@ -2237,7 +2237,7 @@
   <rect x="96" y="177" width="12" height="12" rx="2" fill="#26a641"/>
   <rect x="112" y="177" width="12" height="12" rx="2" fill="#39d353"/>
   <text x="130" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">More</text>
-  <text x="14" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e" opacity="1">8,981 contributions · 162-day streak · longest 162 days
+  <text x="14" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e" opacity="1">9,120 contributions · 163-day streak · longest 163 days
     <set attributeName="opacity" to="0" begin="0s" end="2.00s"/>
     <animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.25s" fill="freeze"/>
   </text>
