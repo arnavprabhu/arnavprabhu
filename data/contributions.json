@@ -1578,7 +1578,7 @@
     {
       "count": 118,
       "date": "2026-07-27",
-      "level": 2,
+      "level": 1,
       "week": 32,
       "weekday": 1
     },
@@ -1956,7 +1956,7 @@
     {
       "count": 115,
       "date": "2026-09-19",
-      "level": 2,
+      "level": 1,
       "week": 39,
       "weekday": 6
     },
@@ -2005,7 +2005,7 @@
     {
       "count": 117,
       "date": "2026-09-26",
-      "level": 2,
+      "level": 1,
       "week": 40,
       "weekday": 6
     },
@@ -2432,7 +2432,7 @@
     {
       "count": 119,
       "date": "2026-11-26",
-      "level": 2,
+      "level": 1,
       "week": 49,
       "weekday": 4
     },
@@ -2523,7 +2523,7 @@
     {
       "count": 244,
       "date": "2026-12-09",
-      "level": 3,
+      "level": 2,
       "week": 51,
       "weekday": 3
     },
@@ -2551,7 +2551,7 @@
     {
       "count": 242,
       "date": "2026-12-13",
-      "level": 3,
+      "level": 2,
       "week": 52,
       "weekday": 0
     },
@@ -2577,25 +2577,32 @@
       "weekday": 3
     },
     {
-      "count": 457,
+      "count": 494,
       "date": "2026-12-17",
       "level": 4,
       "week": 52,
       "weekday": 4
+    },
+    {
+      "count": 4,
+      "date": "2026-12-18",
+      "level": 1,
+      "week": 52,
+      "weekday": 5
     }
   ],
-  "generated_at": "2026-12-17T13:22:49Z",
+  "generated_at": "2026-12-18T12:57:52Z",
   "period": {
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "start": "2025-12-14"
   },
   "stats": {
     "best_day": {
-      "count": 457,
+      "count": 494,
       "date": "2026-12-17"
     },
-    "current_streak": 172,
-    "longest_streak": 172,
+    "current_streak": 173,
+    "longest_streak": 173,
     "monthly_totals": {
       "2025-12": 104,
       "2026-01": 410,
@@ -2609,9 +2616,9 @@
       "2026-09": 1119,
       "2026-10": 1387,
       "2026-11": 2022,
-      "2026-12": 3106
+      "2026-12": 3147
     },
-    "total": 11597
+    "total": 11638
   },
   "username": "arnavprabhu"
 }
