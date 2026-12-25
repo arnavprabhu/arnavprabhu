@@ -2577,16 +2577,23 @@
       "weekday": 3
     },
     {
-      "count": 2,
+      "count": 41,
       "date": "2026-12-24",
       "level": 1,
       "week": 52,
       "weekday": 4
+    },
+    {
+      "count": 11,
+      "date": "2026-12-25",
+      "level": 1,
+      "week": 52,
+      "weekday": 5
     }
   ],
-  "generated_at": "2026-12-24T14:01:26Z",
+  "generated_at": "2026-12-25T13:59:07Z",
   "period": {
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "start": "2025-12-21"
   },
   "stats": {
@@ -2594,8 +2601,8 @@
       "count": 494,
       "date": "2026-12-17"
     },
-    "current_streak": 179,
-    "longest_streak": 179,
+    "current_streak": 180,
+    "longest_streak": 180,
     "monthly_totals": {
       "2025-12": 68,
       "2026-01": 410,
@@ -2609,9 +2616,9 @@
       "2026-09": 1119,
       "2026-10": 1387,
       "2026-11": 2022,
-      "2026-12": 4395
+      "2026-12": 4445
     },
-    "total": 12850
+    "total": 12900
   },
   "username": "arnavprabhu"
 }
